@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Table</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #f5f5f5;
+            padding: 40px 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .table-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th {
+            background: #4a5568;
+            color: white;
+            padding: 16px;
+            text-align: left;
+            font-weight: 600;
+        }
+        td {
+            padding: 14px 16px;
+            border-bottom: 1px solid #eee;
+        }
+        tr:hover {
+            background: #f8f9fa;
+        }
+        tr:last-child td {
+            border-bottom: none;
+        }
+        .status {
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .status-active {
+            background: #c6f6d5;
+            color: #276749;
+        }
+        .status-pending {
+            background: #feebc8;
+            color: #c05621;
+        }
+        .status-inactive {
+            background: #fed7d7;
+            color: #c53030;
+        }
+        .avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+    <h1>User Management</h1>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>User</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="avatar">JD</span>John Doe</td>
+                    <td>john@example.com</td>
+                    <td>Admin</td>
+                    <td><span class="status status-active">Active</span></td>
+                </tr>
+                <tr>
+                    <td><span class="avatar">AS</span>Alice Smith</td>
+                    <td>alice@example.com</td>
+                    <td>Editor</td>
+                    <td><span class="status status-active">Active</span></td>
+                </tr>
+                <tr>
+                    <td><span class="avatar">BJ</span>Bob Johnson</td>
+                    <td>bob@example.com</td>
+                    <td>User</td>
+                    <td><span class="status status-pending">Pending</span></td>
+                </tr>
+                <tr>
+                    <td><span class="avatar">CW</span>Carol White</td>
+                    <td>carol@example.com</td>
+                    <td>Editor</td>
+                    <td><span class="status status-inactive">Inactive</span></td>
+                </tr>
+                <tr>
+                    <td><span class="avatar">DM</span>David Miller</td>
+                    <td>david@example.com</td>
+                    <td>User</td>
+                    <td><span class="status status-active">Active</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
